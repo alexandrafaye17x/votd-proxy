@@ -1,0 +1,7 @@
+{
+  "name": "votd-proxy",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node api/votd.js"
+  }
+}
